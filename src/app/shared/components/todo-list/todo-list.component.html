@@ -1,0 +1,19 @@
+
+<ul class="list-group">
+    <li 
+    *ngFor="let todo of todosArr"
+    class="list-group-item d-flex justify-content-between">
+    <strong>
+        {{todo.todoItem}}
+    </strong>
+
+    <div>
+        <button mat-mini-fab color="primary" class="mr-2" (click)="onTodoEdit(todo)">
+        <mat-icon>edit</mat-icon> </button>
+
+         <button 
+         mat-mini-fab color="warn" (click)="onRemove(todo.todoId)">
+         <mat-icon>delete</mat-icon> </button>
+    </div>
+    </li>
+</ul>
